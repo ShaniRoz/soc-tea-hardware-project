@@ -1,0 +1,56 @@
+# Vivado generated files
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+synth_*/
+impl_*/
+
+# Vivado logs and temporary files
+*.jou
+*.log
+*.str
+*.rpt
+*.rpx
+*.pb
+*.wdb
+*.wcfg
+*.dcp
+
+# Bitstreams and binaries
+*.bit
+*.bin
+*.elf
+*.o
+*.d
+
+# General OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+
+# Embedded Studio / build outputs
+Output/
+Debug/
+Release/
+Obj/
+Exe/
+*.map
+*.ind
+
+# SEGGER / project temporary files
+*.emSession
+*.jlink
+
+# Optional binary outputs
+*.hex
+*.srec
+*.bin
+*.elf
